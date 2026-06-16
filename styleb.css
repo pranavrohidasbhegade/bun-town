@@ -1,0 +1,237 @@
+body{
+    background:#a35b1fe0;
+    font-family:Arial,sans-serif;
+}
+
+/* Navbar */
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#d62300;
+}
+
+/* Hero Banner */
+
+.banner{
+    height:400px;
+}
+
+.banner img{
+    height:400px;
+    object-fit:cover;
+}
+
+/* Category Slider */
+
+.category-scroll{
+    overflow-x:auto;
+    white-space:nowrap;
+    scrollbar-width:none;
+}
+
+.category-scroll::-webkit-scrollbar{
+    display:none;
+}
+
+.category-card{
+    display:inline-block;
+    width:160px;
+    margin-right:15px;
+    background:rgb(255, 255, 255);
+    border-radius:15px;
+    padding:15px;
+    text-align:center;
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+    transition:0.3s;
+}
+
+.category-card:hover{
+    transform:translateY(-5px);
+}
+
+.category-card img{
+    width:100px;
+    height:100px;
+    object-fit:cover;
+    border-radius:50%;
+}
+
+/* Product Cards */
+
+.product-card{
+    transition:0.4s ease;
+}
+
+.product-card:hover{
+    transform:translateY(-10px) scale(1.03);
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+
+.product-card img{
+    height:220px;
+    object-fit:cover;
+}
+
+.price{
+    color:#d62300;
+    font-size:20px;
+    font-weight:bold;
+}
+
+/* Offer Section */
+
+.offer-section{
+    background:#ffcf00;
+    border-radius:20px;
+}
+
+/* Buttons */
+
+.btn-order{
+    background:#d62300;
+    color:white;
+    transition:0.3s;
+}
+
+.btn-order:hover{
+    background:#ffcf00;
+    color:black;
+    transform:scale(1.05);
+}
+/* Footer */
+
+.footer{
+    background:#222;
+    color:#fff;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .banner{
+        height:250px;
+    }
+
+    .hero-title{
+        font-size:2rem;
+    }
+
+    .category-card{
+        width:130px;
+    }
+
+    .category-card img{
+        width:80px;
+        height:80px;
+    }
+
+    .product-card img{
+        height:180px;
+    }
+}
+.logo{
+    font-family: Georgia, serif;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:28px;
+    font-weight:bold;
+    color:#d62300 !important;
+    text-transform:uppercase;
+}
+
+.logo img{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    object-fit:cover;
+}
+.login-modal{
+    background:#f7efdf;
+    border-radius:15px;
+    overflow:hidden;
+}
+
+.login-logo{
+    width:80px;
+    margin-bottom:15px;
+}
+
+.login-title{
+    color:#5c2d17;
+    font-weight:bold;
+}
+
+.phone-box{
+    display:flex;
+    align-items:center;
+    border-bottom:1px solid #ccc;
+    padding:10px;
+    margin-top:20px;
+}
+
+.phone-box span{
+    font-weight:bold;
+    margin-right:10px;
+}
+
+.phone-box input{
+    border:none;
+    outline:none;
+    background:transparent;
+    width:100%;
+}
+
+.login-btn{
+    background:#d9d9d9;
+    color:white;
+    font-weight:bold;
+}
+
+.divider{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.divider::before,
+.divider::after{
+    content:"";
+    flex:1;
+    height:1px;
+    background:#ccc;
+    margin:0 10px;
+}
+
+.login-footer{
+    background:#7a3e22;
+    color:white;
+    justify-content:center;
+    text-align:center;
+    font-size:14px;
+}
+#storeModal .modal-content{
+    border-radius:20px;
+}
+
+#storeModal .card{
+    border:none;
+    box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+#storeModal h5{
+    color:#d62300;
+}
+.modal-backdrop.show{
+    opacity: 0.2 !important;
+}
+.modal {
+    z-index: 1060 !important;
+}
+
+.modal-backdrop {
+    z-index: 1050 !important;
+}
